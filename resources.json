@@ -1,0 +1,18 @@
+[
+  {
+    "name": "developers.figma.com",
+    "url": "https://developers.figma.com/"
+  },
+  {
+    "name": "help.figma.com",
+    "url": "https://help.figma.com/"
+  },
+  {
+    "name": "figma/plugin-samples",
+    "url": "https://github.com/figma/plugin-samples"
+  },
+  {
+    "name": "figma/code-connect",
+    "url": "https://github.com/figma/code-connect"
+  }
+]
